@@ -4,7 +4,7 @@ import numpy as np
 vid = cv.VideoCapture('../data/Task3/Volleyball.mp4')
 vid.set(cv.CAP_PROP_POS_MSEC, 500)
 _, frame = vid.read()
-out = cv.VideoWriter('../data/Task3/volleyball-out.mp4',
+out = cv.VideoWriter('../out/Task3/volleyball-out.mp4',
                      cv.VideoWriter_fourcc(*"mp4v"), vid.get(cv.CAP_PROP_FPS), (frame.shape[1], frame.shape[0]))
 
 frames = []

@@ -4,9 +4,4 @@ main.py
 notes/
 Task3/learn.ipynb
 
-data/Task1/*test.csv
-data/Task1/*train.csv
-data/Task1/*logs.csv
-data/Task2
-data/Task3
-data/Task4/
+data/
